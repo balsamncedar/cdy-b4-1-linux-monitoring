@@ -1,0 +1,26 @@
+# Private keys
+*.pem
+*.key
+
+# Assignment resources
+/source/
+/agent-app/
+
+# Personal study notes
+/study/
+
+# Logs
+*.log
+*.log.*
+
+# Environment variables
+.env
+.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Editor settings
+.vscode/
